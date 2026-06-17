@@ -47,9 +47,8 @@ zomato_project/
 │   ├── 13_rating_prediction.png
 │   └── 14_recommendations.png
 │
-├── src/
-│   └── utils.py                      # Reusable helper functions
-│
+├── venu
+│   
 ├── requirements.txt                  # All dependencies
 ├── .gitignore
 └── README.md
